@@ -13,7 +13,4 @@ plumber.config({
     websocketURL: "wss://plmbr.herokuapp.com",
     apiKey: "XXXXX"
 });
-
-plumber.subscribe(console.log);
-plumber.shout("Hello!");
 ```
