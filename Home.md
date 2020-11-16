@@ -1,5 +1,19 @@
 # Importing Plumber
 
+This example supposes the server is located at [https://plmbr.herokuapp.com/](https://plmbr.herokuapp.com/). Please replace this with the proper URL for your server.
+
+Import the plumber library:
 ```html
-<script src="http:// (SERVER) /plumber.js"></script>
+<script src="https://plmbr.herokuapp.com/plumber.js"></script>
+```
+
+Load a plumber client. Replace `XXXXX` with your API key and `'wss://plmbr.herokuapp.com'` with the correct URL for your server (use `ws://` if you are not using https):
+```javascript
+plumber.config({
+    websocketURL: "wss://plmbr.herokuapp.com",
+    apiKey: "XXXXX"
+});
+
+plumber.subscribe(console.log);
+plumber.shout("Hello!");
 ```
