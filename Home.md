@@ -17,9 +17,15 @@ plumber.config({
 
 # Plumber Basics
 
-Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server. To create a pipe, call `plumber.getPipe`. This function will create a pipe if it doesn't exist or retrieve a pipe if it does exist. For example:
+Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server.
+
+## Creating Pipes
+To create a pipe, call `plumber.getPipe`. This function will create a pipe if it doesn't exist or retrieve a pipe if it does exist. These calls should be made *after* calling `plumber.config()`. For example:
 
 - `pipe = plumber.getPipe('messages')` gets a pipe named `'messages'`
 - `pipe = plumber.getPipe()` gets the "default" pipe (named `'default'`)
+- The `plumber` object itself is also a pipe (the default pipe)
 
-After loading plumber (by calling `plumber.config`).
+## Subscribing to Pipes
+
+If we have a pipe object from plumber (named `pipe`), we can do several things with it. 
