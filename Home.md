@@ -14,3 +14,9 @@ plumber.config({
     apiKey: "XXXXX"
 });
 ```
+
+# Plumber Basics
+
+Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server. To create a pipe, call `plumber.getPipe`. For example, 
+
+After loading plumber (by calling `plumber.config`).
