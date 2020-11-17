@@ -28,4 +28,9 @@ To create a pipe, call `plumber.getPipe`. This function will create a pipe if it
 
 ## Subscribing to Pipes
 
-If we have a pipe object from plumber (named `pipe`), we can do several things with it. 
+To "listen" to pipe events, we need to "subscribe" to the pipe by calling `pipe.subscribe` (if `pipe` is a pipe):
+
+```javascript
+const subscription = pipe.subscribe((data) => {
+});
+```
