@@ -19,4 +19,16 @@ Plumber integrates with [Slack's API](https://api.slack.com/)---specifically, th
     - Under "Features" in the Slack Developers page, select "Event Subscriptions"
     - Scroll down to "subscribe to bot events"
     - Enable the relevant permissions. For example: app_mention, message.channels
+
+# Referencing the Web API
+See [the Slack API documentation](https://api.slack.com/web#methods) for a list of methods. You can call any method by running `pipe.do('slack', payload)` where `payload` is a web method. For example, posting a message using [`chat.postMessage`](https://api.slack.com/methods/chat.postMessage):
+
+```javascript
+pipe.do('slack', {type: 'chat.postMessage', options: { channel: 'C1234567890', text: 'Hello world' } });
+```
+
+Note: we do not need to include `token` here; plumber automatically fills it in, as long as it was supplied in the Plumber Dashboard.
+
+# The Events API
+When you enable the events API in Slack, all you need to do is subscribe and Slack updates will automatically be pushed to your client.
     
