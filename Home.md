@@ -50,3 +50,19 @@ To unsubscribe from a pipe, call `pipe.unsubscribe`:
 pipe.unsubscribe(subscription); // subscription is either the object returned from .subscribe or...
 # the function itself (both should be the same object
 ```
+
+## Pushing Data to Pipes
+
+There are several built-in methods for pushing data to pipes. A simple example is "shouting", which sends data to every object subscribed to the pipe. We can should by either calling:
+
+```javascript
+pipe.shout(data); // data is the data you want to send to other clients
+```
+
+or by calling the "raw" `.do` method (`.shout` calls `.do` automatically):
+
+```javascript
+pipe.do('shout', data);
+```
+
+Any time we push data do a pipe, the method will return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), that resolves with the server's response.
