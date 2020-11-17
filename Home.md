@@ -71,12 +71,14 @@ pipe.do('shout', data);
 
 Any time we push data do a pipe, the method will return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), that resolves with the server's response.
 
+
+
 # Rate Limits
 
 By default, our Plumber server has rate limits to prevent server abuse (if you want no rate limits, you can deploy your own server). By default, our rate limits are:
 
 - No more than 100 requests per second
-- No more than 10000 requests per hour
-- No more than 1000000 requests per day
+- No more than 10,000 requests per hour
+- No more than 1,000,000 requests per day
 
 Hitting any one of these limits will cause an error.
