@@ -15,6 +15,10 @@ plumber.config({
 });
 ```
 
+# API Keys
+
+To get an API key, visit the plumber server (for example, [https://plmbr.herokuapp.com/](https://plmbr.herokuapp.com/)), register for an account, and log in. Visit the dashboard to find your API key.
+
 # Plumber Basics
 
 Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server.
@@ -66,3 +70,13 @@ pipe.do('shout', data);
 ```
 
 Any time we push data do a pipe, the method will return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), that resolves with the server's response.
+
+# Rate Limits
+
+By default, our Plumber server has rate limits to prevent server abuse (if you want no rate limits, you can deploy your own server). By default, our rate limits are:
+
+- No more than 100 requests per second
+- No more than 10000 requests per hour
+- No more than 1000000 requests per day
+
+Hitting any one of these limits will cause an error.
