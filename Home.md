@@ -71,6 +71,7 @@ pipe.do('shout', data);
 
 Any time we push data do a pipe, the method will return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), that resolves with the server's response.
 
+For other things you can do, see
 
 
 # Rate Limits
