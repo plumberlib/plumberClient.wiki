@@ -1,3 +1,3 @@
-- Shout
-- ShareDB
-- Slack
+- [shout](https://github.com/plumberlib/plumberClient/wiki/Shout)
+- [ShareDB](https://github.com/plumberlib/plumberClient/wiki/ShareDB)
+- [Slack](https://github.com/plumberlib/plumberClient/wiki/Slack)
