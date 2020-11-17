@@ -1,5 +1,3 @@
-# Integrations
-
 - Shout
 - ShareDB
 - Slack
