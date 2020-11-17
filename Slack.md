@@ -1,4 +1,4 @@
-Plumber integrates with [Slack's API](https://api.slack.com/)---specifically, the [Web API](https://api.slack.com/web) (for sending messages) and the [events API](https://api.slack.com/events-api) (for receiving messages). In order to use the Slack API:
+Plumber integrates with [Slack's API](https://api.slack.com/)-specifically, the [Web API](https://api.slack.com/web) (for sending messages) and the [events API](https://api.slack.com/events-api) (for receiving messages). In order to use the Slack API:
 
 1. [Create a new Slack app](https://api.slack.com/apps)
 2. Copy the relevant credentials from the Slack Developers page to the Plumber Dashboard
