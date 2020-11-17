@@ -21,7 +21,7 @@ To get an API key, visit the plumber server (for example, [https://plmbr.herokua
 
 # Plumber Basics
 
-Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server.
+Plumber allows programmers to create "pipes" that send and receive data to/from the plumber server. See [the integrations page](https://github.com/plumberlib/plumberClient/wiki/Integrations) for examples of what you can do with pipes.
 
 ## Creating Pipes
 To create a pipe, call `plumber.getPipe`. This function will create a pipe if it doesn't exist or retrieve a pipe if it does exist. These calls should be made *after* calling `plumber.config()`. For example:
@@ -71,7 +71,7 @@ pipe.do('shout', data);
 
 Any time we push data do a pipe, the method will return a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), that resolves with the server's response.
 
-For other things you can do, see
+For other things you can do, see [the integrations page](https://github.com/plumberlib/plumberClient/wiki/Integrations)
 
 
 # Rate Limits
