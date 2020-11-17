@@ -30,5 +30,17 @@ pipe.do('slack', {type: 'chat.postMessage', options: { channel: 'C1234567890', t
 Note: we do not need to include `token` here; plumber automatically fills it in, as long as it was supplied in the Plumber Dashboard.
 
 # The Events API
-When you enable the events API in Slack, all you need to do is subscribe and Slack updates will automatically be pushed to your client.
+When you enable the events API in Slack, all you need to do is subscribe and Slack updates will automatically be pushed to your client. An example message (of type [`'message.channels'`](https://api.slack.com/events/message.channels)):
+
+```javascript
+"event": {
+    "type": "message",
+    "channel": "C024BE91L",
+    "user": "U2147483697",
+    "text": "Live long and prospect.",
+    "ts": "1355517523.000005",
+    "event_ts": "1355517523.000005",
+    "channel_type": "channel"
+}
+```
     
