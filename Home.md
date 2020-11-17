@@ -32,5 +32,21 @@ To "listen" to pipe events, we need to "subscribe" to the pipe by calling `pipe.
 
 ```javascript
 const subscription = pipe.subscribe((data) => {
+    console.log("new data", data);
 });
+```
+
+To test the subscription, we can "shout" in the same pipe (either from this client or from another client:
+
+```javascript
+pipe.shout("hello!");
+```
+
+This should print out `"new data" {type: 'shout', data: 'hello!'}` if you already called `.subscribe`
+
+To unsubscribe from a pipe, call `pipe.unsubscribe`:
+
+```javascript
+pipe.unsubscribe(subscription); // subscription is either the object returned from .subscribe or...
+# the function itself (both should be the same object
 ```
