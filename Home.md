@@ -4,7 +4,7 @@ This example supposes the server is located at [https://plmbr.herokuapp.com/](ht
 
 Import the plumber library:
 ```html
-<script src="https://plmbr.herokuapp.com/plumber.js"></script>
+<script src="https://plumberlib.com/plumber.js"></script>
 ```
 
 Load a plumber client. Replace `XXXXX` with your API key and `'wss://plumberlib.com'` with the correct URL for your server (use `ws://` if you are not using https):
