@@ -7,10 +7,10 @@ Import the plumber library:
 <script src="https://plmbr.herokuapp.com/plumber.js"></script>
 ```
 
-Load a plumber client. Replace `XXXXX` with your API key and `'wss://plmbr.herokuapp.com'` with the correct URL for your server (use `ws://` if you are not using https):
+Load a plumber client. Replace `XXXXX` with your API key and `'wss://plumberlib.com'` with the correct URL for your server (use `ws://` if you are not using https):
 ```javascript
 plumber.config({
-    websocketURL: "wss://plmbr.herokuapp.com",
+    websocketURL: "wss://plumberlib.com",
     apiKey: "XXXXX"
 });
 ```
